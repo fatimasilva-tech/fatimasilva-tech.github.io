@@ -1,0 +1,252 @@
+
+  :root {
+    --navy: #0F2942;
+    --navy-light: #1A3B5C;
+    --teal: #0D9488;
+    --teal-soft: #E6F4F1;
+    --bg-white: #FFFFFF;
+    --bg-gray: #F8FAFC;
+    --text-main: #1E293B;
+    --text-muted: #475569;
+    --border: #CBD5E1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-white);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  header {
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--navy);
+    text-decoration: none;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.98rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  nav a:hover, nav a:focus {
+    background-color: var(--teal-soft);
+    color: var(--navy);
+    outline: 2px solid var(--teal);
+  }
+  .hero {
+    background-color: var(--navy);
+    color: #FFFFFF;
+    padding: 4.5rem 1.5rem;
+  }
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  .hero .tagline {
+    display: inline-block;
+    background-color: rgba(13, 148, 136, 0.25);
+    border: 1px solid #2DD4BF;
+    color: #CCFBF1;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+    font-weight: 800;
+  }
+  .hero .subtitle {
+    font-size: 1.35rem;
+    color: #5EEAD4;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+  }
+  .hero .strategic-line {
+    font-size: 1.15rem;
+    color: #E2E8F0;
+    margin-bottom: 1.75rem;
+  }
+  .hero p.intro {
+    max-width: 780px;
+    font-size: 1.12rem;
+    color: #F8FAFC;
+    margin-bottom: 2rem;
+  }
+  .btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+  }
+  .btn-primary {
+    background-color: var(--teal);
+    color: #FFFFFF;
+  }
+  .btn-primary:hover {
+    background-color: #0F766E;
+  }
+  .btn-secondary {
+    background-color: transparent;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+  }
+  .btn-secondary:hover {
+    background-color: rgba(255,255,255,0.1);
+  }
+  section {
+    padding: 4rem 1.5rem;
+  }
+  section.alt {
+    background-color: var(--bg-gray);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  h2 {
+    font-size: 1.85rem;
+    color: var(--navy);
+    margin-bottom: 1.25rem;
+    border-left: 5px solid var(--teal);
+    padding-left: 0.85rem;
+  }
+  h3 {
+    font-size: 1.3rem;
+    color: var(--navy);
+    margin-bottom: 0.75rem;
+  }
+  p { margin-bottom: 1.1rem; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 1.75rem;
+    margin-top: 1.5rem;
+  }
+  .card {
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.75rem;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.25rem 0.7rem;
+    border-radius: 6px;
+    margin-bottom: 0.85rem;
+  }
+  .badge-dev {
+    background-color: var(--teal-soft);
+    color: #0F766E;
+  }
+  .badge-concept {
+    background-color: #E2E8F0;
+    color: #334155;
+  }
+  ul {
+    padding-left: 1.35rem;
+    margin-bottom: 1.1rem;
+  }
+  li { margin-bottom: 0.5rem; }
+  .legal-box {
+    background-color: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+  }
+  .draft-notice {
+    background-color: #FEF3C7;
+    border-left: 4px solid #D97706;
+    color: #78350F;
+    padding: 1rem 1.25rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+  }
+  .screenshot-placeholder {
+    border: 2px dashed var(--border);
+    background-color: var(--bg-gray);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    color: var(--text-muted);
+    margin: 1.25rem 0;
+  }
+  footer {
+    background-color: var(--navy);
+    color: #E2E8F0;
+    padding: 2.5rem 1.5rem;
+    font-size: 0.95rem;
+  }
+  footer a {
+    color: #5EEAD4;
+    text-decoration: underline;
+  }
+  .footer-grid {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+/* Adaptaciones para GitHub Pages y pantallas pequeñas */
+:root { --teal:#0F766E; }
+html { scroll-padding-top: 110px; }
+body { overflow-wrap: anywhere; }
+.hero { background: linear-gradient(125deg,#0F2942,#163E50); }
+.hero h1 { font-size: clamp(2.5rem,6vw,4.2rem); letter-spacing:-.045em; }
+.hero .subtitle { font-size:clamp(1.3rem,3vw,1.8rem); }
+.hero .intro { max-width: 700px; }
+.grid-2 { grid-template-columns: repeat(auto-fit,minmax(min(100%,310px),1fr)); }
+.card { box-shadow:0 6px 24px rgba(15,41,66,.05); }
+a { color:#0F766E; text-underline-offset:3px; }
+a:focus-visible { outline:3px solid #0D9488; outline-offset:3px; }
+.skip-link { position:absolute; left:1rem; top:-100px; background:white; padding:1rem; z-index:200; }
+.skip-link:focus { top:0; }
+.page-heading { background:#0F2942; color:white; padding:3rem 1.5rem; }
+.page-heading h1 { font-size:clamp(1.8rem,4vw,2.7rem); line-height:1.2; margin:.8rem 0; }
+.page-heading a { color:#99F6E4; }
+.legal-box { max-width:850px; margin:0 auto; padding:0; border:0; }
+.legal-box h3 { margin-top:1.8rem; }
+.project-link { display:inline-block; font-weight:700; margin-top:.5rem; }
+@media(max-width:600px) { header {position:static;} html {scroll-padding-top:0;} .nav-container {padding:1rem;} nav {gap:.25rem;} nav a {font-size:.92rem;padding:.4rem;} .hero,section {padding:2.5rem 1rem;} .card {padding:1.25rem;} .page-heading {padding:2rem 1rem;} .legal-box {padding:0;} }
